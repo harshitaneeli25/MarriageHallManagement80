@@ -1,3 +1,4 @@
+
 # Marriage Hall Booking Management System
 
 ## Project Overview
@@ -102,3 +103,11 @@ The main objective is to reduce manual work, simplify marriage hall reservation 
 College Mini Project Demonstration and Viva  
 Department of Computer Science and Engineering  
 Alva's Institute of Engineering and Technology
+
+
+
+
+
+outputlink:   http://localhost:8081/
+
+<img width="1917" height="857" alt="image" src="https://github.com/user-attachments/assets/0737256a-67a1-414c-ae04-ec8c631f37df" />
